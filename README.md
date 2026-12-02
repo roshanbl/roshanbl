@@ -6,8 +6,6 @@
 
 <br/>
 
-<img src="assets/sec-about.svg" width="100%" alt="About Me" />
-
 <img src="assets/terminal.svg" width="100%" alt="Terminal: whoami - BL Roshan, Cybersecurity Enthusiast. 100+ CTF challenges solved. 20+ security tools used." />
 
 </div>
