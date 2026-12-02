@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="BL Roshan - Cybersecurity Enthusiast | Ethical Hacker | Security Researcher" />
 
-<img src="assets/typing.svg" width="100%" alt="Cybersecurity Enthusiast, Ethical Hacker, Security Researcher, Cyber Security Professional" />
+<img src="assets/typing.svg" width="100%" alt="Diavolo" />
 
 <br/>
 
