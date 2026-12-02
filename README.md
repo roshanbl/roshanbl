@@ -12,9 +12,6 @@
 
 </div>
 
-<p align="center">
-I'm a passionate cybersecurity enthusiast dedicated to understanding and improving digital security. I enjoy exploring vulnerabilities, understanding attack vectors, and developing defensive strategies. I'm constantly learning and participating in CTF challenges to enhance my skills.
-</p>
 
 <div align="center">
 
