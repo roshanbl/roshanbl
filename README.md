@@ -13,26 +13,6 @@
 
 <div align="center">
 
-<img src="assets/sec-tools.svg" width="100%" alt="Tools" />
-
-<img src="assets/sub-security.svg" width="100%" alt="Security Tools" />
-
-<p align="center">
-  <img src="assets/badges/wireshark.svg" height="28" alt="Wireshark" />
-  <img src="assets/badges/metasploit.svg" height="28" alt="Metasploit" />
-  <img src="assets/badges/burpsuite.svg" height="28" alt="Burp Suite" />
-  <img src="assets/badges/nmap.svg" height="28" alt="Nmap" />
-</p>
-
-<img src="assets/sub-platforms.svg" width="100%" alt="Platforms and OS" />
-
-<p align="center">
-  <img src="assets/badges/kali.svg" height="28" alt="Kali Linux" />
-  <img src="assets/badges/linux.svg" height="28" alt="Linux" />
-  <img src="assets/badges/windows.svg" height="28" alt="Windows" />
-  <img src="assets/badges/vmware.svg" height="28" alt="VMware" />
-</p>
-
 <img src="assets/sec-interests.svg" width="100%" alt="Areas of Interest" />
 
 <img src="assets/interests.svg" width="100%" alt="Areas of interest: Penetration Testing (network, web application, and wireless security); Malware Analysis (reverse engineering and behavioral analysis); Network Security (traffic analysis and intrusion detection); Digital Forensics (incident response and evidence collection); Security Automation (Python scripts for security tasks); CTF Competitions (capture the flag challenges); Web Application Security (OWASP Top 10 vulnerabilities); Cryptography (encryption and cryptanalysis)" />
