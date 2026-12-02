@@ -2,11 +2,11 @@
 
 <img src="assets/header.svg" width="100%" alt="BL Roshan - Cybersecurity Enthusiast | Ethical Hacker | Security Researcher" />
 
-<img src="assets/typing.svg" width="100%" alt="Diavolo" />
+<img src="assets/typing.svg?v=2" width="100%" alt="Diavolo" />
 
 <br/>
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami - BL Roshan, Cybersecurity Enthusiast. 100+ CTF challenges solved. 20+ security tools used." />
+<img src="assets/terminal.svg?v=2" width="100%" alt="Terminal: whoami - BL Roshan, Cybersecurity Enthusiast. 100+ CTF challenges solved. 20+ security tools used." />
 
 </div>
 
