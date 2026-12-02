@@ -23,19 +23,19 @@ I'm a passionate cybersecurity enthusiast dedicated to understanding and improvi
 <img src="assets/sub-security.svg" width="100%" alt="Security Tools" />
 
 <p align="center">
-  <img src="assets/badges/wireshark.svg" height="30" alt="Wireshark" />
-  <img src="assets/badges/metasploit.svg" height="30" alt="Metasploit" />
-  <img src="assets/badges/burpsuite.svg" height="30" alt="Burp Suite" />
-  <img src="assets/badges/nmap.svg" height="30" alt="Nmap" />
+  <img src="assets/badges/wireshark.svg" height="34" alt="Wireshark" />
+  <img src="assets/badges/metasploit.svg" height="34" alt="Metasploit" />
+  <img src="assets/badges/burpsuite.svg" height="34" alt="Burp Suite" />
+  <img src="assets/badges/nmap.svg" height="34" alt="Nmap" />
 </p>
 
 <img src="assets/sub-platforms.svg" width="100%" alt="Platforms and OS" />
 
 <p align="center">
-  <img src="assets/badges/kali.svg" height="30" alt="Kali Linux" />
-  <img src="assets/badges/linux.svg" height="30" alt="Linux" />
-  <img src="assets/badges/windows.svg" height="30" alt="Windows" />
-  <img src="assets/badges/vmware.svg" height="30" alt="VMware" />
+  <img src="assets/badges/kali.svg" height="34" alt="Kali Linux" />
+  <img src="assets/badges/linux.svg" height="34" alt="Linux" />
+  <img src="assets/badges/windows.svg" height="34" alt="Windows" />
+  <img src="assets/badges/vmware.svg" height="34" alt="VMware" />
 </p>
 
 <img src="assets/sec-interests.svg" width="100%" alt="Areas of Interest" />
@@ -45,9 +45,9 @@ I'm a passionate cybersecurity enthusiast dedicated to understanding and improvi
 <img src="assets/sec-learning.svg" width="100%" alt="Learning Resources I Use" />
 
 <p align="center">
-  <a href="https://tryhackme.com/p/roshanbl"><img src="assets/badges/tryhackme.svg" height="30" alt="TryHackMe" /></a>
-  <a href="https://app.hackthebox.com/profile/roshanbl"><img src="assets/badges/hackthebox.svg" height="30" alt="HackTheBox" /></a>
-  <a href="https://picoctf.org/"><img src="assets/badges/picoctf.svg" height="30" alt="PicoCTF" /></a>
+  <a href="https://tryhackme.com/p/roshanbl"><img src="assets/badges/tryhackme.svg" height="34" alt="TryHackMe" /></a>
+  <a href="https://app.hackthebox.com/profile/roshanbl"><img src="assets/badges/hackthebox.svg" height="34" alt="HackTheBox" /></a>
+  <a href="https://picoctf.org/"><img src="assets/badges/picoctf.svg" height="34" alt="PicoCTF" /></a>
 </p>
 
 <img src="assets/sec-certs.svg" width="100%" alt="Certifications" />
@@ -57,8 +57,8 @@ I'm a passionate cybersecurity enthusiast dedicated to understanding and improvi
 <img src="assets/sec-connect.svg" width="100%" alt="Let's Connect" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/bl-roshan-523386329/"><img src="assets/badges/linkedin.svg" height="30" alt="LinkedIn" /></a>
-  <a href="mailto:roshanbl.2007@gmail.com"><img src="assets/badges/email.svg" height="30" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/bl-roshan-523386329/"><img src="assets/badges/linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="mailto:roshanbl.2007@gmail.com"><img src="assets/badges/email.svg" height="34" alt="Email" /></a>
 </p>
 
 <img src="assets/sec-expertise.svg" width="100%" alt="Expertise" />
